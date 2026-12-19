@@ -39,5 +39,5 @@ class Customer(BaseModel):
 def predict(customer:Customer):
     raw=pd.DataFrame([customer.model_dump()])
     prob=predict_churn(raw,model,scaler,columns)[0]
-    return {"churn_probalility":round(float(prob),4)}
+    return {"churn_probability":round(float(prob),4)}
 
